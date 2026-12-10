@@ -50,7 +50,7 @@
 
 ### 3️⃣ Data Analytics & Automation（數據分析與自動化管線）
 
-#### 🩺 [Medical Appointment Data Analytics Project (醫療預約不赴約分析)](https://github.com)
+#### 🩺 [Medical Appointment Data Analytics Project (醫療預約不赴約分析)](https://github.com/icybbin/Medical_appointment)
 *   **分析目標：** 透過歷史就診數據，挖掘患者「不赴約 (No-show)」的核心影響因子與行為趨勢。
 *   **執行架構：** 使用 `Python (Pandas)` 進行數據清洗與防錯處理 ➔ 透過 `SQL` 關聯查詢年齡、預約週期與簡訊通知（SMS）的赴約率差異 ➔ 以 `Tableau` 建構互動式商業洞察儀表板。
 
