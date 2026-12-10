@@ -11,11 +11,11 @@
 ## 🛠️ Tech Stack & Core Competencies
 
 ### 📊 Data & Analytics
-![Python](https://shields.io)
-![SQL](https://shields.io)
-![Tableau](https://shields.io)
-![Excel](https://shields.io)
-![Streamlit](https://shields.io)
+![Python]
+![SQL]
+![Tableau]
+![Excel]
+![Streamlit]
 
 *   **Data Pipeline & Analysis:** 探索性數據分析 (EDA) | 數據清洗與型態控制 | 進階 SQL 關聯查詢 | 金融與複利量化建模 (`Pandas` / `NumPy`)
 *   **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 串接與容錯機制 (Fallback) | 非結構化 PDF 文本解析 (`pypdf`)
