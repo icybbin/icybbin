@@ -1,63 +1,65 @@
-# 👋 Hi, I'm icy, a Data-Driven Marketer & Project Strategist
+# 👋 Hi, I'm Icy Hu | Product & Market Analyst
 
-🎯 **Connecting Data Insights with Market Strategies & Project Execution**
+🎯 **Connecting Data Insights with User Pain Points & Business Execution**
 
-我是一位對數據分析充滿熱誠的跨界實踐者。雖然非統計或計算機科班出身，但我具備 **Account Executive (AE)** 與 **Content Marketing** 的實戰心法，擅長精準捕捉客戶需求與市場洞察。同時參與過科研項目，具備數據收集，清洗，分析及可視化的能力。
+我是一位兼具**數據分析實戰力**與**市場業務敏感度**的跨界實踐者。非傳統技術科班出身，擁有 **Account Executive (AE)**、**Content Marketing** 與 **跨界專案營運** 的第一線背景，擅長從真實業務場景中發現痛點，並透過數據工具與產品思維將解決方案落地。
 
-目前我深耕於 **NGO 項目管理與運營**，將**定性與定量分析**真正落地於實際業務中——從設計問卷、解讀用戶滿意度、優化轉化率，到策劃大型活動（如慈善跑、綠色環保大賽）及跨界對接（如區議員合作）。我致力於用數據說故事，將冷冰冰的指標轉化為可執行的商業決策。
+目前專注於**產品分析（Product Analytics）**、**市場洞察（Market Research）**與**數據驅動決策**，能夠獨立完成從「痛點調研 ➔ 數據清洗與建模 ➔ 產品原型部署 / 商業可行性驗證」的完整閉環。
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Core Competencies
 
 ### 📊 Data & Analytics
 ![Python](https://shields.io)
 ![SQL](https://shields.io)
 ![Tableau](https://shields.io)
 ![Excel](https://shields.io)
-*   **Methodology:** 定性與定量研究方法 | 問卷設計與數據清洗 | 探索性數據分析 (EDA)
+![Streamlit](https://shields.io)
 
-### 📢 Domain Knowledge & Execution
-*   **Marketing & Insights:** 內容行銷（Content Marketing） | 用候增長與轉化率優化（CRO） | 商業敏銳度
-*   **Project Management:** 項目提案與落地（Proposal Writing） | 公共與政府關係對接 | 客戶關係管理 (AE)
-*   **Creative Mindset:** 視覺視覺設計（如活動吉祥物設計） | 品牌文案撰寫
-*   **Data Pipeline & Analysis:** 探索性數據分析 (EDA) | 異常值處理與防錯機制 (Try-Catch Automation) | 進階 SQL 關聯查詢 (Advanced Relational Querying)
-*   **Business Methodology:** AARRR 漏斗轉化率優化 (Funnel Conversion) | 行銷渠道歸因分析 (Marketing Channel Attribution) | 定量問卷設計與用戶滿意度建模 (CSAT Analysis) 
+*   **Data Pipeline & Analysis:** 探索性數據分析 (EDA) | 數據清洗與型態控制 | 進階 SQL 關聯查詢 | 金融與複利量化建模 (`Pandas` / `NumPy`)
+*   **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 串接與容錯機制 (Fallback) | 非結構化 PDF 文本解析 (`pypdf`)
 
-
----
-
-## 📈 Featured Projects & Portfolio (Work in Progress 🏗️)
-
-我正在逐步將過往的行銷與 NGO 實戰經驗，轉化為端到端 (End-to-End) 的數據分析作品集。以下是正在建構與優化的項目：
-
-### 🩺 [Project 1] Medical Appointment Data Analytics Project (醫療預約數據分析專案)
-*   **Repository:** 🔗 [查看本專案程式碼與報表]([https://github.com](https://github.com/icybbin/Medical_appointment)) 
-*   **Description:** 一個完整的醫療數據分析端到端流程。旨在透過歷史數據預測並分析患者「不赴約 (No-show)」的核心原因與趨勢。
-*   **Tech Stack:** Python | SQL | Tableau
-*   **Contribution:**
-    *   **Python (`main.py`):** 建立自動化數據歸檔機制與 Robust 環境設定，使用 `Pandas` 進行數據選取與初步特徵檢查，並導入防錯機制 (Try-Catch)。
-    *   **SQL (`medical.sql`):** 撰寫高級查詢提取核心指標，深度分析患者年齡、預約週期、簡訊通知 (SMS) 與赴約率之間的關鍵關聯性。
-    *   **Tableau (`medical_tableau_analysis.twb`):** 將分析結果轉化為互動式商業儀表板，提供決策者一目了然的視覺化洞察。
-
-### 🔍 [Project 2] NGO 活動優化與渠道轉化率分析
-*   **Status:** 🏗️ *In Progress (Building Pipeline & Dashboard)*
-*   **Description:** 結合目前的 NGO 業務場景，分析活動問卷、用戶滿意度與行銷渠道數據，透過 SQL 提取指標、Python 進行定性文本與定量分析，並用 Tableau 打造漏斗轉化看板。
-*   **Tech Stack:** SQL | Python (Pandas/Seaborn) | Tableau
-
-### 📊 [Project 3] 綠色環保大賽：前期市場調研與受眾意向分析
-*   **Status:** 📅 *Upcoming*
-*   **Description:** 配合即將與區議員對接的環保大賽，進行前置的定量市場調研，預測受眾參與意願，為活動 Proposal 提供數據支撐。
-*   **Tech Stack:** Excel | Tableau | 定量分析
+### 💡 Product & Market Insights
+*   **0-to-1 Product Ideation:** 市場痛點分析 | 商業可行性評估 (Business Feasibility) | 單元經濟與成本控管模型
+*   **User Research & QA:** UX 用戶訪談指南 (SOP) | 滿意度指標 (CSAT) 拆解 | UAT 用戶驗收測試計畫與測試案例設計
+*   **Business & Communication:** 客戶需求挖掘 (AE) | 內容行銷與受眾洞察 (Content Marketing) | 跨部門與外部利益相關者協作
 
 ---
 
-## 💼 Core Experience Highlights
+## 🚀 Portfolio & Featured Projects
 
-*   **NGO Operations & Event Management (Current):** 負責多職能落地，擅長從活動反饋中提煉優化方向，提升參與者轉化。主導項目提案，並負責慈善跑（Charity Run）視覺與吉祥物設計。
-*   **Account Executive & Content Marketing (Past):** 第一線對接客戶、挖掘潛在需求，並將其轉化為高轉化率的社群貼文與內容策略。
+### 1️⃣ Data Products & Financial/Insurance Tools（數據產品與商業工具）
+
+| 專案名稱 | 核心解決痛點與商業價值 | 技術棧 | 連結 |
+| :--- | :--- | :--- | :--- |
+| **HK MPF Performance & Portfolio Analyzer**<br>*(香港強積金績效與組合分析器)* | 解決香港強積金數據分散與高管理費（FER）痛點。內建 11 家受託人、446 隻成分基金數據，提供跨受託人複利模擬、一鍵投資組合再平衡計算及四象限同儕透視。 | `Python` `Pandas` `NumPy` `Streamlit` `Plotly` | [🌐 Live App](https://streamlit.app) \| [📂 Repo](https://github.com) |
+| **Medical Insurance Comparator**<br>*(香港醫療險保單 PDF 對比工具)* | 針對保險從業人員比對保單條款繁瑣的痛點，自動提取 PDF「保障利益表」並生成 14 大核心維度對比表（附原文頁碼標註），支援即時 HTML 報告匯出與快取加速。 | `Python` `Streamlit` `pypdf` `OpenRouter API` | [🌐 Live App](https://hk-medical-compare.streamlit.app/) \| [📂 Repo](https://github.com) |
 
 ---
+
+### 2️⃣ 0-to-1 Product Ideation & Validation（產品孵化與商業驗證）
+
+#### 🧠 [Mindust (碎碎念) — 0 到 1 產品概念孵化與商業驗證專案](https://github.com)
+*   **專案定位：** 面向非線性思維創作者的輕量化靈感捕捉畫布（研發啟動前全流程需求與驗證基準設計）。
+*   **核心產出：**
+    *   **商業可行性報告 (`Business Feasibility Report`)：** 拆解市場結構性痛點，制定三階段產品路線圖（Roadmap）與 Go/No-Go 指標，設計 Freemium 與終身制定價及 AI 成本控管模型。
+    *   **用戶研究與品質驗證 (`UX SOP & UAT`)：** 撰寫標準化 UX 訪談指南、UAT 測試計畫與 15 項核心測試案例（CSV），確保產品體驗與商業邏輯閉環。
+
+---
+
+### 3️⃣ Data Analytics & Automation（數據分析與自動化管線）
+
+#### 🩺 [Medical Appointment Data Analytics Project (醫療預約不赴約分析)](https://github.com)
+*   **分析目標：** 透過歷史就診數據，挖掘患者「不赴約 (No-show)」的核心影響因子與行為趨勢。
+*   **執行架構：** 使用 `Python (Pandas)` 進行數據清洗與防錯處理 ➔ 透過 `SQL` 關聯查詢年齡、預約週期與簡訊通知（SMS）的赴約率差異 ➔ 以 `Tableau` 建構互動式商業洞察儀表板。
+
+#### 📈 [Daily US Stocks & ETFs News Bot (美股與 ETF 自動化情報簡報)](https://github.com)
+*   **解決痛點：** 解決每日財經資訊過載問題，自動抓取大盤指數與科技股行情、計算 5 日/20 日均線多空趨勢並繪製 30 日走勢圖。
+*   **自動化架構：** 結合 `yfinance`、`Matplotlib` 與多模型 AI 輪詢機制，透過 `GitHub Actions` 實現零伺服器定時排程，每日自動發送響應式 HTML 簡報至信箱。
+
+---
+
 
 ## 📫 Connect with me
 
