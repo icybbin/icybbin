@@ -40,7 +40,7 @@
 
 ### 2️⃣ 0-to-1 Product Ideation & Validation（產品孵化與商業驗證）
 
-#### 🧠 [Mindust (碎碎念) — 0 到 1 產品概念孵化與商業驗證專案](https://github.com)
+#### 🧠 [Mindust (碎碎念) — 0 到 1 產品概念孵化與商業驗證專案](https://github.com/icybbin/Product-Ideation/tree/main)
 *   **專案定位：** 面向非線性思維創作者的輕量化靈感捕捉畫布（研發啟動前全流程需求與驗證基準設計）。
 *   **核心產出：**
     *   **商業可行性報告 (`Business Feasibility Report`)：** 拆解市場結構性痛點，制定三階段產品路線圖（Roadmap）與 Go/No-Go 指標，設計 Freemium 與終身制定價及 AI 成本控管模型。
