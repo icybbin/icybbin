@@ -54,7 +54,7 @@
 *   **分析目標：** 透過歷史就診數據，挖掘患者「不赴約 (No-show)」的核心影響因子與行為趨勢。
 *   **執行架構：** 使用 `Python (Pandas)` 進行數據清洗與防錯處理 ➔ 透過 `SQL` 關聯查詢年齡、預約週期與簡訊通知（SMS）的赴約率差異 ➔ 以 `Tableau` 建構互動式商業洞察儀表板。
 
-#### 📈 [Daily US Stocks & ETFs News Bot (美股與 ETF 自動化情報簡報)](https://github.com)
+#### 📈 [Daily US Stocks & ETFs News Bot (美股與 ETF 自動化情報簡報)](https://github.com/icybbin/Daily_US_Stocks_ETFs_News_Bot)
 *   **解決痛點：** 解決每日財經資訊過載問題，自動抓取大盤指數與科技股行情、計算 5 日/20 日均線多空趨勢並繪製 30 日走勢圖。
 *   **自動化架構：** 結合 `yfinance`、`Matplotlib` 與多模型 AI 輪詢機制，透過 `GitHub Actions` 實現零伺服器定時排程，每日自動發送響應式 HTML 簡報至信箱。
 
