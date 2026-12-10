@@ -33,7 +33,7 @@
 
 | 專案名稱 | 核心解決痛點與商業價值 | 技術棧 | 連結 |
 | :--- | :--- | :--- | :--- |
-| **HK MPF Performance & Portfolio Analyzer**<br>*(香港強積金績效與組合分析器)* | 解決香港強積金數據分散與高管理費（FER）痛點。內建 11 家受託人、446 隻成分基金數據，提供跨受託人複利模擬、一鍵投資組合再平衡計算及四象限同儕透視。 | `Python` `Pandas` `NumPy` `Streamlit` `Plotly` | [🌐 Live App](https://hk-mpf-analyzer.streamlit.app/) \| [📂 Repo](https://github.com) |
+| **HK MPF Performance & Portfolio Analyzer**<br>*(香港強積金績效與組合分析器)* | 解決香港強積金數據分散與高管理費（FER）痛點。內建 11 家受託人、446 隻成分基金數據，提供跨受託人複利模擬、一鍵投資組合再平衡計算及四象限同儕透視。 | `Python` `Pandas` `NumPy` `Streamlit` `Plotly` | [🌐 Live App](https://hk-mpf-analyzer.streamlit.app/) \| [📂 Repo](https://github.com/icybbin/hk-mpf-analyzer) |
 | **Medical Insurance Comparator**<br>*(香港醫療險保單 PDF 對比工具)* | 針對保險從業人員比對保單條款繁瑣的痛點，自動提取 PDF「保障利益表」並生成 14 大核心維度對比表（附原文頁碼標註），支援即時 HTML 報告匯出與快取加速。 | `Python` `Streamlit` `pypdf` `OpenRouter API` | [🌐 Live App](https://hk-medical-compare.streamlit.app/) \| [📂 Repo](https://github.com) |
 
 ---
