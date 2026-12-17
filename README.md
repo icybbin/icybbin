@@ -2,9 +2,9 @@
 
 🎯 **Connecting Data Insights with User Pain Points & Business Execution**
 
-我是一位兼具**數據分析實戰力**與**市場業務敏感度**的跨界實踐者。非傳統技術科班出身，擁有 **Account Executive (AE)**、**Content Marketing** 與**跨界專案營運**的第一線背景，擅長從真實業務場景中發現痛點，並透過數據工具與產品思維將解決方案落地。
+我是一位兼具**數據分析實戰力**與**市場業務敏感度**的跨界實踐者。非傳統技術科班出身，擁有 **Account Executive**、**Content Marketing** 與**跨界專案營運**的第一線背景，擅長從真實業務場景中發現痛點，並透過數據工具與產品思維將解決方案落地。
 
-目前專注於**產品分析（Product Analytics）**、**市場洞察（Market Research）與數據驅動決策**，能夠獨立完成從「痛點調研 ➔ 數據清洗與建模 ➔ 產品原型部署 / 商業可行性驗證」的完整閉環。
+目前專注於**Product Analytics**、**Market Research 與數據驅動決策**，能夠獨立完成從「痛點調研 ➔ 數據清洗與建模 ➔ 產品原型部署 / 商業可行性驗證」的完整閉環。
 
 > 作品開發方式：由我主導產品方向、數據規則設計與實測驗收，程式開發結合 AI 協作完成。
 
@@ -21,9 +21,9 @@
 
 ### 💡 Product & Market Insights
 
-- **0-to-1 Product Ideation:** 市場痛點分析 | 商業可行性評估 (Business Feasibility) | 單元經濟與成本控管模型
+- **0-to-1 Product Ideation:** 市場痛點分析 | Business Feasibility | 單元經濟與成本控管模型
 - **User Research & QA:** UX 用戶訪談指南 (SOP) | 滿意度指標 (CSAT) 拆解 | UAT 用戶驗收測試計畫與測試案例設計
-- **Business & Communication:** 客戶需求挖掘 (AE) | 內容行銷與受眾洞察 (Content Marketing) | 跨部門與外部利益相關者協作
+- **Business & Communication:** 客戶需求挖掘 (AE) | Content Marketing | 跨部門與外部利益相關者協作
 
 ---
 
@@ -39,7 +39,7 @@
 
 ---
 
-### 2️⃣ 0-to-1 Product Ideation & Validation（產品孵化與商業驗證）
+### 2️⃣ 0-to-1 Product Ideation & Validation
 
 #### 🧠 [Mindust (碎碎念) — 0 到 1 產品概念孵化與商業驗證專案](https://github.com/icybbin/Product-Ideation)
 
@@ -50,7 +50,7 @@
 
 ---
 
-### 3️⃣ Data Analytics & Automation（數據分析與自動化管線）
+### 3️⃣ Data Analytics & Automation
 
 #### 🩺 [Medical Appointment Data Analytics Project (醫療預約不赴約分析)](https://github.com/icybbin/Medical_appointment)
 
