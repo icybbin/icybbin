@@ -13,17 +13,15 @@
 ## 🛠️ Tech Stack & Core Competencies
 
 ### 📊 Data & Analytics
+**Excel | SPSS | SQL（查詢）| Python（自學，基礎）| Tableau | Streamlit**
 
-**Python** | **SQL** | **Tableau** | **Excel** | **Streamlit**
-
-- **Data Pipeline & Analysis:** 探索性數據分析 (EDA) | 數據清洗與型態控制 | 進階 SQL 關聯查詢 | 金融與複利量化建模 (`Pandas` / `NumPy`)
-- **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 串接與容錯機制 (Fallback) | 非結構化 PDF 文本解析 (`pypdf`)
+- **Data & Analysis:** 探索性數據分析 (EDA) | 數據清洗 | SQL 關聯查詢 | 複利與收費試算 (`Pandas` / `NumPy`)
+- **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 應用 | PDF 文本解析 (`pypdf`)
 
 ### 💡 Product & Market Insights
-
-- **0-to-1 Product Ideation:** 市場痛點分析 | Business Feasibility | 單元經濟與成本控管模型
-- **User Research & QA:** UX 用戶訪談指南 (SOP) | 滿意度指標 (CSAT) 拆解 | UAT 用戶驗收測試計畫與測試案例設計
-- **Business & Communication:** 客戶需求挖掘 (AE) | Content Marketing | 跨部門與外部利益相關者協作
+- **0-to-1 Product Ideation:** 市場痛點分析 | 商業可行性評估 | 定價與成本測算（概念階段）
+- **User Research & QA:** UX 用戶訪談指南 (SOP) | UAT 測試計畫與案例設計
+- **Business & Communication:** 客戶需求挖掘 (AE) | Content Marketing | 跨部門協作
 
 ---
 
