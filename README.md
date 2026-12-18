@@ -13,7 +13,7 @@
 ## 🛠️ Tech Stack & Core Competencies
 
 ### 📊 Data & Analytics
-**Excel | SPSS | SQL（查詢）| Python（基礎）| Tableau | Streamlit**
+**Excel | SPSS | SQL | Python（基礎）| Tableau | Streamlit**
 
 - **Data & Analysis:** 探索性數據分析 (EDA) | 數據清洗 | SQL關聯查詢 | 複利與收費試算 (`Pandas` / `NumPy`)
 - **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 應用 | PDF文本解析 (`pypdf`)
