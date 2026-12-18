@@ -31,9 +31,9 @@
 
 | 專案名稱 | 核心解決痛點與商業價值 | 技術棧 | 連結 |
 | --- | --- | --- | --- |
-| **HK MPF Performance & Portfolio Analyzer**（香港強積金績效與組合分析器） | 解決香港強積金數據分散與高管理費（FER）痛點。內建11家受託人、446隻成分基金數據，提供跨受託人複利模擬、一鍵投資組合再平衡計算及四象限同儕透視。 | `Python` `Pandas` `NumPy` `Streamlit` `Plotly` | [🌐 Live App](https://hk-mpf-analyzer.streamlit.app/) \| [📂 Repo](https://github.com/icybbin/hk-mpf-analyzer) |
+| **HK MPF Performance & Portfolio Analyzer**（香港強積金績效與組合分析器） | 解決香港強積金數據分散與高管理費（FER）痛點。內建11家受託人、446隻成分基金數據，提供跨受託人複利模擬、一鍵投資組合再平衡計算及四象限同儕透視；設入門／專業雙模式。 | `Python` `Pandas` `NumPy` `Streamlit` `Plotly` | [🌐 Live App](https://hk-mpf-analyzer.streamlit.app/) \| [📂 Repo](https://github.com/icybbin/hk-mpf-analyzer) |
 | **Medical Insurance Comparator**（香港醫療險保單PDF對比工具） | 針對保險從業人員比對保單條款繁瑣的痛點，自動提取 PDF「保障利益表」並生成14大核心維度對比表（附原文頁碼標註），支援即時 HTML 報告匯出與快取加速。 | `Python` `Streamlit` `pypdf` `OpenRouter API` | [🌐 Live App](https://hk-medical-compare.streamlit.app/) \| [📂 Repo](https://github.com/icybbin/medical-insurance-comparator) |
-| **FIND MOVIE**（找片推薦工具） | 面向香港市場的電影推薦網站，整合IMDb、TMDB、豆瓣公開數據共58,670部電影；以數據規則（心情、時間、類別、地區、語言、評分加權）配對，非即時AI分析。港台中譯名分工與官方海報標準，設每月自動更新。 | `JavaScript` `Python` `GitHub Pages` `GitHub Actions` | [🌐 Live App](https://icybbin.github.io/find_movie_tool/) \| [📂 Repo](https://github.com/icybbin/select_movie_tool) |
+| **FIND MOVIE**（揀戲推薦工具） | 面向香港市場的電影推薦網站，整合IMDb、TMDB、豆瓣公開數據共58,670部電影；以數據規則（心情、時間、類別、地區、語言、評分加權）配對，非即時AI分析。港台中譯名分工與官方海報標準，設每月自動更新。 | `JavaScript` `Python` `GitHub Pages` `GitHub Actions` | [🌐 Live App](https://icybbin.github.io/find_movie_tool/) \| [📂 Repo](https://github.com/icybbin/select_movie_tool) |
 
 ---
 
