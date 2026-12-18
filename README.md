@@ -13,15 +13,15 @@ Currently focused on **Product Analytics**, **Market Research** and **Data-drive
 ## 🛠️ Tech Stack & Core Competencies
 
 ### 📊 Data & Analytics
-**Excel | SPSS | SQL | Python（基礎）| Tableau | Streamlit**
+**Excel | SPSS | SQL | Python(basics) | Tableau | Streamlit**
 
-- **Data & Analysis:** 探索性數據分析 (EDA) | 數據清洗 | SQL關聯查詢 | 複利與收費試算 (`Pandas` / `NumPy`)
-- **Automation & AI Integration:** 自動化排程 (`GitHub Actions`) | LLM API 應用 | PDF文本解析 (`pypdf`)
+- **Data & Analysis:** Exploratory data analysis | Data cleaning | SQL relational queries | Compound interest & fee modelling (`Pandas` / `NumPy`)
+- **Automation & AI Integration:** Scheduled automation(`GitHub Actions`) |  LLM API applications | PDF text parsing (pypdf)
 
 ### 💡 Product & Market Insights
-- **0-to-1 Product Ideation:** 市場痛點分析 | 商業可行性評估 | 定價與成本測算（概念階段）
-- **User Research & QA:** UX 用戶訪談指南 (SOP) | UAT測試計畫與案例設計
-- **Business & Communication:** 客戶需求挖掘 (AE) | Content Marketing | 跨部門協作
+- **0-to-1 Product Ideation:** Market pain-point analysis | Business feasibility assessment | Pricing & cost estimation (concept stage)
+- **User Research & QA:** UX interview guides (SOP) | UAT test planning & case design
+- **Business & Communication:** Client needs discovery (AE) | Content marketing | Cross-functional collaboration
 
 ---
 
