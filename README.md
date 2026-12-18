@@ -4,9 +4,9 @@
 
 I've worked as an **Account Executive**, in **Content Marketing**, and as a **Research Assistant** — not a traditional tech background. Working on the business front line taught me to spot real problems, and I use **Data Analysis** and **Product Thinking** to turn solutions into working tools.
 
-目前專注於**Product Analytics**、**Market Research 與數據驅動決策**，能夠獨立完成從「痛點調研 ➔ 數據清洗與建模 ➔ 產品原型部署 / 商業可行性驗證」的完整閉環。
+Currently focused on **Product Analytics**, **Market Research** and **Data-driven Decision-making**, with hands-on experience taking projects from **Problem Research** through **Data Cleaning and Modelling** to **Prototype Deployment** and **Business Feasibility Validation**.
 
-> 作品開發方式：由我主導產品方向、數據規則設計與實測驗收，程式開發結合AI協作完成。
+> How I build: I lead product direction, data rule design and hands-on testing; development is done in collaboration with AI.
 
 ---
 
