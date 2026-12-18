@@ -27,7 +27,7 @@ Currently focused on **Product Analytics**, **Market Research** and **Data-drive
 
 ## 🚀 Portfolio & Featured Projects
 
-### 1️⃣ Data Products & Financial/Insurance Tools（數據產品與商業工具）
+### 1️⃣ Data Products & Financial/Insurance Tools
 
 | 專案名稱 | 核心解決痛點與商業價值 | 技術棧 | 連結 |
 | --- | --- | --- | --- |
