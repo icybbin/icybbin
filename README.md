@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Icy Hu | Product & Market Analyst
+## 👋 Hi, I'm Icy Hu | 
 
 🎯 **Connecting Data Insights with User Pain Points & Business Execution**
 
