@@ -41,10 +41,10 @@ Currently focused on **Product Analytics**, **Market Research** and **Data-drive
 
 #### 🧠 [Mindust (碎碎念) — 0 到 1 產品概念孵化與商業驗證專案](https://github.com/icybbin/Product-Ideation)
 
-- **專案定位：** 面向非線性思維創作者的輕量化靈感捕捉畫布（研發啟動前全流程需求與驗證基準設計）。
-- **核心產出：**
-  - **`Business Feasibility Report`：** 拆解市場結構性痛點，制定三階段Roadmap與Go/No-Go指標，設計Freemium與終身制定價及AI成本控管模型。
-  - **`UX SOP & UAT`：** 撰寫標準化 UX 訪談指南、UAT 測試計畫與15項核心測試案例（CSV），確保產品體驗與商業邏輯閉環。
+- **Positioning：** A lightweight idea-capture canvas for non-linear thinkers; full pre-development requirements and validation framework (concept stage, not a launched product).
+- **Key outputs：**
+  - **`Business Feasibility Report`：** Market pain-point analysis, a three-phase roadmap with Go/No-Go criteria, Freemium and lifetime pricing design, and an AI cost-control model.
+  - **`UX SOP & UAT`：** Standardised UX interview guide, UAT test plan and 15 core test cases (CSV), closing the loop between product experience and business logic.
 
 ---
 
@@ -52,13 +52,13 @@ Currently focused on **Product Analytics**, **Market Research** and **Data-drive
 
 #### 🩺 [Medical Appointment Data Analytics Project (醫療預約不赴約分析)](https://github.com/icybbin/Medical_appointment)
 
-- **分析目標：** 透過110,521筆歷史就診數據，挖掘患者「不赴約 (No-show)」的核心影響因子與行為趨勢。
-- **執行架構：** 使用 `Python (Pandas)` 進行數據清洗與防錯處理 ➔ 透過 `SQL` 關聯查詢年齡、預約週期與SMS通知的赴約率差異 ➔ 以 `Tableau` 建構互動式商業洞察儀表板。
+- **Goal：** Identify the key drivers and behavioural patterns behind patient no-shows from 110,521 historical appointment records.
+- **Approach：** Data cleaning and validation with Python `Python (Pandas)` ➔ `SQL` relational queries comparing attendance rates by age, booking lead time and SMS reminders ➔ interactive business-insight dashboard in `Tableau`.
 
 #### 📈 [Daily US Stocks & ETFs News Bot (美股與ETF自動化情報簡報)](https://github.com/icybbin/Daily_US_Stocks_ETFs_News_Bot)
 
-- **解決痛點：** 解決每日財經資訊過載問題，自動抓取大盤指數與科技股行情、計算5日/20日均線多空趨勢並繪製30日走勢圖。
-- **自動化架構：** 結合 `yfinance`、`Matplotlib` 與多模型 AI 輪詢機制，透過 `GitHub Actions` 實現零伺服器定時排程，每日自動發送響應式 HTML 簡報至信箱。
+- **Problem：** Daily financial information overload. Automatically fetches index and tech-stock prices, calculates 5-day / 20-day moving-average trends and plots 30-day charts.
+- **Automation：** `yfinance`、`Matplotlib` with multi-model AI fallback, scheduled serverlessly via `GitHub Actions`, delivering a responsive HTML briefing by email every day.
 
 ---
 
