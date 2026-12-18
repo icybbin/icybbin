@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Icy Hu | 
+## 👋 Hi, I'm Icy Hu | Account Executive & Proofreader → Product & Market Analysis
 
 🎯 **Connecting Data Insights with User Pain Points & Business Execution**
 
