@@ -2,7 +2,7 @@
 
 🎯 **Connecting Data Insights with User Pain Points & Business Execution**
 
-我是一位兼具**數據分析實戰力**與**市場業務敏感度**的跨界實踐者。非傳統技術科班出身，擁有 **Account Executive**、**Content Marketing**、**Research Assistant** 與**跨界專案營運**的第一線背景，擅長從真實業務場景中發現痛點，並透過數據工具與產品思維將解決方案落地。
+I've worked as an **Account Executive**, in **Content Marketing**, and as a **Research Assistant** — not a traditional tech background. Working on the business front line taught me to spot real problems, and I use **Data Analysis** and **Product Thinking** to turn solutions into working tools.
 
 目前專注於**Product Analytics**、**Market Research 與數據驅動決策**，能夠獨立完成從「痛點調研 ➔ 數據清洗與建模 ➔ 產品原型部署 / 商業可行性驗證」的完整閉環。
 
